@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hội Gay Lọ 🌈</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- MENU -->
+    <header>
+
+        <div class="logo">
+            💗 GAY LỌ
+        </div>
+
+        <nav>
+            <a href="#home">Trang chủ</a>
+            <a href="#about">Giới thiệu</a>
+            <a href="#gallery">Hình ảnh</a>
+            <a href="#contact">Liên hệ</a>
+        </nav>
+
+    </header>
+
+
+    <!-- TRANG CHỦ -->
+    <section id="home" class="home">
+
+        <div class="hearts">
+            <span>♥</span>
+            <span>♥</span>
+            <span>♥</span>
+            <span>♥</span>
+            <span>♥</span>
+            <span>♥</span>
+        </div>
+
+        <div class="home-content">
+
+            <div class="big-heart">♥</div>
+
+            <h1>HỘI GAY LỌ</h1>
+
+            <p>
+                Nơi hội tụ những đại trượng cao to
+                đến hội.
+            </p>
+
+            <a href="#about" class="button">
+                KHÁM PHÁ NGAY 💗
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- GIỚI THIỆU -->
+    <section id="about" class="about">
+
+        <h2>💗 GIỚI THIỆU 💗</h2>
+
+        <div class="about-box">
+
+            <p>
+                 Nơi đây tập hợp các đại tráng với cơ thể cao to, đen hôi.
+            </p>
+
+            <p>
+                Quy tụ những thằng gay
+            </p>
+
+        </div>
+
+
+        <!-- THÀNH VIÊN -->
+
+        <h2 class="member-title">
+            🌈 THÀNH VIÊN
+        </h2>
+
+        <p class="subtitle">
+            Bấm vào ảnh để khám phá từng thành viên 💕
+        </p>
+
+
+        <div class="members">
+
+
+            <!-- HIẾU -->
+
+            <div class="member" onclick="showInfo('hieu')">
+
+                <img src="images/hieu.jpg" alt="Hiếu">
+
+                <h3>HIẾU</h3>
+
+                <p>💗 Bấm để xem</p>
+
+            </div>
+
+
+            <!-- AN -->
+
+            <div class="member" onclick="showInfo('an')">
+
+                <img src="images/an.jpg" alt="An">
+
+                <h3>AN</h3>
+
+                <p>💗 Bấm để xem</p>
+
+            </div>
+
+
+            <!-- BẢO -->
+
+            <div class="member" onclick="showInfo('bao')">
+
+                <img src="images/bao.jpg" alt="Bảo">
+
+                <h3>BẢO</h3>
+
+                <p>💗 Bấm để xem</p>
+
+            </div>
+
+
+            <!-- MINH -->
+
+            <div class="member" onclick="showInfo('minh')">
+
+                <img src="images/minh.jpg" alt="Minh">
+
+                <h3>MINH</h3>
+
+                <p>💗 Bấm để xem</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- HÌNH ẢNH -->
+
+    <section id="gallery" class="gallery">
+
+        <h2>📸 HÌNH ẢNH</h2>
+
+        <p>
+            Những khoảnh khắc đáng nhớ của hội 💕
+        </p>
+
+    </section>
+
+
+    <!-- LIÊN HỆ -->
+
+    <section id="contact" class="contact">
+
+        <h2>💌 LIÊN HỆ</h2>
+
+        <p>
+            Muốn gia nhập hội? Hãy liên hệ!
+        </p>
+
+        <div class="contact-box">
+
+            <p>💗 Email: gaylo@example.com</p>
+
+            <p>📞 Điện thoại: 0123 456 789</p>
+
+            <p>📍 Hà Nội, Việt Nam</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            💗 © 2026 - HỘI GAY LỌ 💗
+        </p>
+
+    </footer>
+
+
+    <!-- BẢNG THÔNG TIN -->
+
+    <div id="infoBox" class="info-box">
+
+        <div class="info-content">
+
+            <span class="close" onclick="closeInfo()">×</span>
+
+            <div class="popup-heart">♥</div>
+
+            <h2 id="infoName"></h2>
+
+            <p id="infoDescription"></p>
+
+        </div>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        function showInfo(name) {
+
+            const infoBox =
+                document.getElementById("infoBox");
+
+            const infoName =
+                document.getElementById("infoName");
+
+            const infoDescription =
+                document.getElementById("infoDescription");
+
+
+            if (name === "hieu") {
+
+                infoName.innerHTML = "🔥 HIẾU";
+
+                infoDescription.innerHTML =
+                    "Vừa gay vừa cháy 🔥";
+
+            }
+
+            else if (name === "an") {
+
+                infoName.innerHTML = "🔥 AN";
+
+                infoDescription.innerHTML =
+                    "Cháy go 🔥";
+
+            }
+
+            else if (name === "bao") {
+
+                infoName.innerHTML = "💀 BẢO";
+
+                infoDescription.innerHTML =
+                    "Vai gãy 💀";
+
+            }
+
+            else if (name === "minh") {
+
+                infoName.innerHTML = "🌈 MINH";
+
+                infoDescription.innerHTML =
+                    "Siêu gay 🌈";
+
+            }
+
+            infoBox.style.display = "flex";
+        }
+
+
+        function closeInfo() {
+
+            document.getElementById("infoBox").style.display = "none";
+
+        }
+
+
+        window.onclick = function(event) {
+
+            const box =
+                document.getElementById("infoBox");
+
+            if (event.target === box) {
+
+                box.style.display = "none";
+
+            }
+
+        };
+
+    </script>
+
+</body>
+
+</html>
