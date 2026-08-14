@@ -4,20 +4,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hội Gay Lọ</title>
 
-    <title>Hội Gay Lọ 🌈</title>
-
-    <link rel="stylesheet" href="css/style.css">
+    <!-- CSS cùng thư mục với index.html -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <!-- MENU -->
     <header>
-
-        <div class="logo">
-            💗 GAY LỌ
-        </div>
+        <div class="logo">💗 GAY LỌ</div>
 
         <nav>
             <a href="#home">Trang chủ</a>
@@ -25,7 +22,6 @@
             <a href="#gallery">Hình ảnh</a>
             <a href="#contact">Liên hệ</a>
         </nav>
-
     </header>
 
 
@@ -33,7 +29,6 @@
     <section id="home" class="home">
 
         <div class="hearts">
-            <span>♥</span>
             <span>♥</span>
             <span>♥</span>
             <span>♥</span>
@@ -48,8 +43,7 @@
             <h1>HỘI GAY LỌ</h1>
 
             <p>
-                Nơi hội tụ những đại trượng cao to
-                đến hội.
+                Nơi hội tụ những đại trượng huyền thoại.
             </p>
 
             <a href="#about" class="button">
@@ -69,35 +63,29 @@
         <div class="about-box">
 
             <p>
-                 Nơi đây tập hợp các đại tráng với cơ thể cao to, đen hôi.
-            </p>
-
-            <p>
-                Quy tụ những thằng gay
+                Nơi đây tập hợp các đại trượng với cơ thể
+                cao to, đen hôi.
             </p>
 
         </div>
 
 
-        <!-- THÀNH VIÊN -->
-
-        <h2 class="member-title">
-            🌈 THÀNH VIÊN
-        </h2>
+        <h2>🌈 THÀNH VIÊN</h2>
 
         <p class="subtitle">
-            Bấm vào ảnh để khám phá từng thành viên 💕
+            Bấm vào ảnh để xem thông tin 💕
         </p>
 
+
+        <!-- THÀNH VIÊN -->
 
         <div class="members">
 
 
             <!-- HIẾU -->
-
             <div class="member" onclick="showInfo('hieu')">
 
-                <img src="images/hieu.jpg" alt="Hiếu">
+                <img src="hieu.jpg" alt="Hiếu">
 
                 <h3>HIẾU</h3>
 
@@ -107,10 +95,9 @@
 
 
             <!-- AN -->
-
             <div class="member" onclick="showInfo('an')">
 
-                <img src="images/an.jpg" alt="An">
+                <img src="an.jpg" alt="An">
 
                 <h3>AN</h3>
 
@@ -120,10 +107,9 @@
 
 
             <!-- BẢO -->
-
             <div class="member" onclick="showInfo('bao')">
 
-                <img src="images/bao.jpg" alt="Bảo">
+                <img src="bao.jpg" alt="Bảo">
 
                 <h3>BẢO</h3>
 
@@ -133,10 +119,9 @@
 
 
             <!-- MINH -->
-
             <div class="member" onclick="showInfo('minh')">
 
-                <img src="images/minh.jpg" alt="Minh">
+                <img src="minh.jpg" alt="Minh">
 
                 <h3>MINH</h3>
 
@@ -150,54 +135,38 @@
 
 
     <!-- HÌNH ẢNH -->
-
     <section id="gallery" class="gallery">
 
         <h2>📸 HÌNH ẢNH</h2>
 
         <p>
-            Những khoảnh khắc đáng nhớ của hội 💕
+            Những hình ảnh của hội 💕
         </p>
 
     </section>
 
 
     <!-- LIÊN HỆ -->
-
     <section id="contact" class="contact">
 
         <h2>💌 LIÊN HỆ</h2>
 
         <p>
-            Muốn gia nhập hội? Hãy liên hệ!
+            Thông tin liên hệ của hội.
         </p>
-
-        <div class="contact-box">
-
-            <p>💗 Email: gaylo@example.com</p>
-
-            <p>📞 Điện thoại: 0123 456 789</p>
-
-            <p>📍 Hà Nội, Việt Nam</p>
-
-        </div>
 
     </section>
 
 
     <!-- FOOTER -->
-
     <footer>
 
-        <p>
-            💗 © 2026 - HỘI GAY LỌ 💗
-        </p>
+        <p>💗 © 2026 - HỘI GAY LỌ 💗</p>
 
     </footer>
 
 
-    <!-- BẢNG THÔNG TIN -->
-
+    <!-- POPUP -->
     <div id="infoBox" class="info-box">
 
         <div class="info-content">
@@ -216,7 +185,6 @@
 
 
     <!-- JAVASCRIPT -->
-
     <script>
 
         function showInfo(name) {
